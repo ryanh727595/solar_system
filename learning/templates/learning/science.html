@@ -1,0 +1,24 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Science Study | Study Hub</title>
+  <link rel="stylesheet" href="{% static 'learning/site.css' %}">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar"><a class="brand" href="{% url 'learning:home' %}"><span class="brand-mark">✦</span> Study Hub</a><span class="top-note">SUBJECT 01 &nbsp; / &nbsp; SCIENCE</span></header>
+    <section class="hero science-hero">
+      <a class="back-link" href="{% url 'learning:home' %}">← &nbsp; Back to Study Hub</a>
+      <p class="eyebrow">SCIENCE STUDY</p>
+      <h1>Look up.<br><span>Wonder more.</span></h1>
+      <p class="intro">Welcome, explorer. Our solar system is a fascinating neighbourhood of the Sun, eight planets, and many smaller worlds. Let’s begin by discovering what makes each one unique.</p>
+    </section>
+    <section class="welcome-card"><span class="card-icon" aria-hidden="true">✦</span><div><p class="card-kicker">A NOTE FOR CURIOUS MINDS</p><h2>Every big discovery starts with a question.</h2><p>What would you like to learn about the planets today?</p></div></section>
+    <section class="original-page"><div><p class="card-kicker">ALREADY IN THIS REPOSITORY</p><h2>Visit the original solar system page</h2><p>Open the existing interactive page and explore it as it was built.</p></div><a class="original-link" href="{% url 'learning:solar_system' %}">Open solar_system.html <span aria-hidden="true">↗</span></a></section>
+    <footer>Keep asking questions <span>✦</span></footer>
+  </main>
+</body>
+</html>
